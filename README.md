@@ -1,23 +1,15 @@
 # gtools
 Efficient self-defined tools for development in Linux
 
-## Install
-```
-bash install.sh
-```
-
 ## Intro
-### `ls`-like
-* **lconda** - List your conda envs, but you need to specify path.
-* **lnvidia** - Show `nvidia-smi` info dynamicly.
-* **lscreen** - List your screens.
-### GitHub
+### Git
 * **gits** - `git status`.
-* **gitig** - Create `.gitignore` to the path in your input arg.
-### Linux system
-* **gsh** - create GTooth-styled `bash` template file.
-* **sbrc** - `source ~/.bashrc`.
-* **oo** - If using VScode, exit without leaving zombies.
+* **gitp** - `git push`.
+* **gitpl** - `git pull`.
+* **gitc** - `git commit`.
+* **gitca** - `git commit --amend`.
+* **gitch** - `git checkout` (with tab completion).
+* **gitb** - `git branch` (with tab completion).
+* **gitl** - `git log --oneline --graph --decorate`.
 ### Others
-* **gd** - Given gdrive id, `gdown` it.
-* **instor** - Install my prefered torch version & its dependencies.
+* **ccup** - Update Claude Code to the latest version.
